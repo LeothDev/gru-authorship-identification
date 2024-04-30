@@ -1,14 +1,8 @@
-# -*- coding: utf-8 -*-
-"""
-Created on Wed Apr 24 08:52:18 2024
-
-@author: User
-"""
 import csv
 import os
 import random
 
-path_paragraphs = 'C:/Users/User/Documents/uni docs/ailab proj/paragraphstest.csv' #all paragraphs
+path_paragraphs = 'C:/Users/User/Documents/uni docs/ailab proj/paragraphstest.csv' #create csv with all paragraphs (includes empty)
 path_final = 'C:/Users/User/Documents/uni docs/ailab proj/filtered.csv' #cleaned, without empty lines, and randomized
 paragraphs = "C:/Users/User/Documents/uni docs/ailab proj/test/b" #folder with txt files of authors
 
