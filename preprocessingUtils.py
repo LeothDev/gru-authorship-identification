@@ -8,7 +8,7 @@ import random
 from contextlib import suppress
 
 
-def remove_stopwords(text):
+def remove_stopwords(text) -> list:
     """
     Takes as input a string and returns a list of all the words in the string with stopwords removed.
     :param text: string
@@ -54,7 +54,7 @@ def wordize(author: dir) -> list:
     return remove_stopwords(res)
 
 
-def join_paragraphs(wordlist: list, low=200, high=800):
+def join_paragraphs(wordlist: list, low=200, high=800) -> list:
     """
     Takes as input a list of strings and arranges it creating lists of strings whose length in characters is randomly
     between low and high
@@ -76,7 +76,7 @@ def join_paragraphs(wordlist: list, low=200, high=800):
     return res
 
 
-def final_write(paragraphs: list, out):
+def final_write(paragraphs: list, out) -> None:
     """
     Writes the strings in paragraphs into out filename
     :param paragraphs: list of strings
@@ -89,7 +89,7 @@ def final_write(paragraphs: list, out):
             f.write('\n')
 
 
-def extract_1000(filename, out):
+def extract_1000(filename, out) -> None:
     """
     extracts the first 1000 lines from filename txt file and writes them into out.
     :param filename: file
@@ -121,3 +121,35 @@ def padding(filename, out, n=182, pad='antani'):
             new_lines.append(string)
     with open(out, 'w') as fh:
         fh.writelines(new_lines)
+
+
+def join_books(author: dir, books_dir: dir) -> str:
+    """
+    Joins all the text content from an author's books in a single string
+    :param author: directory with author's books
+    :param books_dir: directory with authors
+    :return: string with all books from an author
+    """
+    res = ""
+    books = os.listdir(f'{books_dir}/{author}')
+    for book in books:
+        with open(f'{books_dir}/{author}/{book}') as f:
+            res += f.read() + '\n'
+    return res
+
+
+def text_split(text: str, length=100) -> list:
+    """
+    Takes as input a text and arranges it in strings of 100 words it stored in a list
+    :param text: strings with text
+    :param length: line length in words number
+    :return: res: a list of strings with 100 words each
+    """
+    res = []
+    text_list = text.split()
+    j = 0
+    for i in range(length, len(text.split()), length):
+        temp = " ".join(text_list[j:i])
+        j = i
+        res.append(temp)
+    return res
