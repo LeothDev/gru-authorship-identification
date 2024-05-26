@@ -2,6 +2,7 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 from torch.optim import Adam
+from torchmetrics import Accuracy
 
 import lightning as L
 from lightning.pytorch.utilities.types import OptimizerLRScheduler
@@ -9,12 +10,13 @@ from torch.utils.data import DataLoader, TensorDataset
 
 
 class GRUNN(L.LightningModule):
-    def __init__(self, input_size, hidden_size, num_layers, num_classes, device):
+    def __init__(self, input_size, hidden_size, num_layers, num_classes, device, lr):
         super().__init__()
         self.hidden_size = hidden_size
         self.num_layers = num_layers
         self.gru = nn.GRU(input_size, hidden_size, num_layers, device=device, batch_first=True)
         self.fc = nn.Linear(hidden_size, num_classes)
+        self.lr = lr
 
     def forward(self, x):
         h0 = torch.zeros(self.num_layers, x.size(0), self.hidden_size).to(self.device)
@@ -27,8 +29,13 @@ class GRUNN(L.LightningModule):
         paras, authors = batch
         outputs = self(paras)
         loss = nn.CrossEntropyLoss()(outputs, authors)
-        self.log("train_loss", loss)
+        accuracy = Accuracy(task="multiclass", num_classes=40)
+        acc = accuracy(outputs, authors)
+        # print(loss)
+        logValues = {"loss": loss,
+                     "acc" : acc}
+        self.log_dict(logValues, on_step=True, on_epoch=True, enable_graph=True, prog_bar=True)
         return loss
 
     def configure_optimizers(self):
-        return Adam(self.parameters(), lr=0.001)
+        return Adam(self.parameters(), lr=self.lr)
