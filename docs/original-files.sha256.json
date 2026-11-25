@@ -1,0 +1,150 @@
+[
+  {
+    "path": ".gitignore",
+    "sha256": "1719b7bb0c563c97c657f948737abf9d76b8cab606abf2b5643a0cf822424623"
+  },
+  {
+    "path": "1000_raw_paragraphs_115.zip",
+    "sha256": "96a762c0b3700c865e6f3e52de25550a97a3a2af083af2df17df065601a36330"
+  },
+  {
+    "path": "1000_raw_paragraphs_145.zip",
+    "sha256": "15782e5bfa2d804c3f8bf13654c33c3322a0dc4c744a2d96ba9eaa79f42669b9"
+  },
+  {
+    "path": "1000_raw_paragraphs_latin-1.zip",
+    "sha256": "a6613b509c83260378e5fe5b6830d21bd748c2873fa01fdc134e144330c461c0"
+  },
+  {
+    "path": "Gutendex/ANSIColorCodes.py",
+    "sha256": "45a5b749665659ca8c330a70766f8478a9dc619d6f88e3ee4197d01d9050c3ce"
+  },
+  {
+    "path": "Gutendex/GetParagraphs&CSV/getCSV.py",
+    "sha256": "81097baa98ad38575510e34685ee1d0744c3e6ecf8372c7ea4c17ae0499c3812"
+  },
+  {
+    "path": "Gutendex/GetParagraphs&CSV/getParagraphs.py",
+    "sha256": "3eb5c36673e001bbe091a63a834c94ac1e4585e51816f5a68c2003531aaf3ec5"
+  },
+  {
+    "path": "Gutendex/README.md",
+    "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+  },
+  {
+    "path": "Gutendex/gutendex.py",
+    "sha256": "d78c0c1da63221bf7aff22a5903813591dc05c43bf3c42ca680314e56c2a3a25"
+  },
+  {
+    "path": "Gutendex/top100Authors.py",
+    "sha256": "fc311ebed908ffc221c6a496cb635f99796fdae41e955e6e1f3964647fc22a36"
+  },
+  {
+    "path": "Paper",
+    "sha256": "e30c98fb96b11823fa1ae86b8d2bf2bfe91328d8b0aabc2a2ffdf5fd0f8b0c29"
+  },
+  {
+    "path": "Project_log_csv",
+    "sha256": "f3bbf097bc2533d89793c540a1ddb7bdbfe000adc5ec94c3b65fbcafcd8abd61"
+  },
+  {
+    "path": "README.md",
+    "sha256": "723d8b854332e46b0358aedadea62fe32fadd39714d4c1966fde6376df49b6e8"
+  },
+  {
+    "path": "References/C18-1033.pdf",
+    "sha256": "5267cb90f2b5002a24bd4a38503cda212d1069b4920d5f656a1583fc377b6e88"
+  },
+  {
+    "path": "References/DeepLearningBasedAuthorshipIdentification.pdf",
+    "sha256": "f358a48fafb9022e38200f5ba19265edb3a466a01fda7c380f89bc751aff995e"
+  },
+  {
+    "path": "References/GRU-Networks.url",
+    "sha256": "fad2eb84c06899e9e2ce4ed3539febbedfb8e09fe86086f0cd40094abd534f91"
+  },
+  {
+    "path": "References/GloVe.url",
+    "sha256": "e64fadf0d757eafde75b5683fd8bc40b88db9f898d908145815dd69a79d76e44"
+  },
+  {
+    "path": "References/LSTM-ClearlyExplained.url",
+    "sha256": "48ddb919841b92f4687342215d3c0dd3030760a761f91d414185d4caffa370a0"
+  },
+  {
+    "path": "References/LSTM-Network.url",
+    "sha256": "0e3fea13e75c2e6a0ca7aa0529f7384cb91f6e35b64690a96eb40ea50452725e"
+  },
+  {
+    "path": "References/LSTM-PyTorch.url",
+    "sha256": "75d0f7adeb99ff5fac57601a08d50297483bc2eaaf84450adddc588b1443a086"
+  },
+  {
+    "path": "References/MLFramework-AuthorshipIdentification.pdf",
+    "sha256": "2d6982bfb164ac53758dde5691500b83d449bb523a6e556b62271abf8728c4c7"
+  },
+  {
+    "path": "References/RNN-ClearlyExplained.url",
+    "sha256": "e5eb475ef9de2fdc31b8468ccba1bc98afc8e96f6644d2ace69f7510844a9ed3"
+  },
+  {
+    "path": "References/Reuter-50_50.zip",
+    "sha256": "d1de4af0f439c9ffd097dc30ea15fb22cb015e1cbfde986bb5da0622904dbd0d"
+  },
+  {
+    "path": "References/StackedDenoisingEncoders.pdf",
+    "sha256": "347c1f736888846cbaaa3527d567b6dc16dc25af2c65c794c10d7bc24c79d920"
+  },
+  {
+    "path": "extract_1000.py",
+    "sha256": "84b40d166a91c39455f05172ed9fb2bbc52e08bdd5f005de43827f28cb9c7291"
+  },
+  {
+    "path": "get paragraphs/b/b+1.txt",
+    "sha256": "9170e8512c3a604e72994e82249f6f97357106474e1468265861c0e7a8ffcda0"
+  },
+  {
+    "path": "get paragraphs/b/b2.txt",
+    "sha256": "e25cc1f23d1de704b9d55d218e92e09261f926be553438616e3042d5a909466d"
+  },
+  {
+    "path": "get paragraphs/getparagraphs.py",
+    "sha256": "665a7e25554e0a83106c9d938d3a17541d9967f49df3a0d4abfe3938b83d1fc4"
+  },
+  {
+    "path": "get paragraphs/paragraphs.csv",
+    "sha256": "9fb26a49aa73af14b8760c648090111c973c4fd54b3fabd5c69acbfb2bf72f10"
+  },
+  {
+    "path": "main/GRUNN",
+    "sha256": "4aa9f86ae05433c18f1670bf749538490cf94233bdd59403fe0bc345e1ce49f2"
+  },
+  {
+    "path": "main/customDataset.py",
+    "sha256": "4c0bf6cb6c1dbc5d7c461623c939c9223acf7a589950bb9cdf9a8bc257a4b0ee"
+  },
+  {
+    "path": "main/main.py",
+    "sha256": "3a2a0716358f89484cc507294cbd50c5f2746658adf1d3353752c5dcfe783b72"
+  },
+  {
+    "path": "main/rawCSV.csv",
+    "sha256": "bef9bca6ce7ad906d05feafb91f7f10122a10138d2a16969e5d402280c634b9e"
+  },
+  {
+    "path": "main/trainTestUtils.py",
+    "sha256": "916af68c70be1a418cfd34b502d2f7d3c9701e823bbe357169d4cefc449ffe9e"
+  },
+  {
+    "path": "main/utilsEmbedding.py",
+    "sha256": "099c37dcd75578e38752898a9d7775b95204486256beaf198865e14215062b5f"
+  },
+  {
+    "path": "presentation slides",
+    "sha256": "378a03195f8cf2e3089c1e672ac9223f01c4dc53c6650e7c66b61d018a89ba78"
+  },
+  {
+    "path": "raw_paragraphs.py",
+    "sha256": "407a2aeab878faa6c052ebdb54675baf68f2f7ec0f38bc218f7dc489e6914189"
+  }
+]

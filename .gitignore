@@ -1,6 +1,35 @@
-CK&CK+/
-PyQt-Test
-Scripts/GutendexJSON/
-Scripts/NewReqGutendex/GutendexJSON
-Scripts/OldReqsGutendex
-Scripts/NewReqGutendex/GutendexBooks
+# Local Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editor and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local credentials
+.env
+.env.*
+!.env.example
+
+# Regenerable downloads and training outputs
+glove.6B/
+GutendexBooks/
+GutendexJSON/
+lightning_logs/
+checkpoints/
+*.ckpt
+rawCSV-OHE.csv
+
+# Pipeline outputs and packaging
+data/processed/
+runs/
+*.egg-info/
+build/
+dist/
